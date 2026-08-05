@@ -1,0 +1,25 @@
+# Virtual Environment
+myenv/
+venv/
+ENV/
+env/
+.venv/
+
+# Python Cache & Compilation
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Environment Variables & Secrets
+.env
+.env.*
+
+# Editor / IDE configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

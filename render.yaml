@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: roinet-backend
+    env: python
+    plan: free # Deploys on Render's free tier
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        sync: false # Render will ask you to paste your Neon DB connection string during setup
+      - key: SECRET_KEY
+        generateValue: true # Render will generate a random secure key automatically
