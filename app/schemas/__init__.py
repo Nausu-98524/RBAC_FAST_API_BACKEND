@@ -4,7 +4,7 @@ from app.schemas.common_schemas import PageResponse, FolderResponse
 
 from app.schemas.group_schemas import GroupBase, GroupCreate, GroupUpdate, GroupResponse, GroupListResponse
 
-from app.schemas.permission_schemas import PersmissionItem, PermissionUpdateRequest, GroupPermissionsUpdate, UserPermissionsUpdate
+from app.schemas.permission_schemas import PermissionItem, PermissionUpdateRequest, GroupPermissionsUpdate, UserPermissionsUpdate
 
 from app.schemas.user_schemas import UserBase, UserCreate, UserUpdate, UserResponse, UserListResponse, UserLogResponse, UserLogListResponse
 
@@ -21,7 +21,7 @@ __all__ = [
     'GroupUpdate',
     'GroupResponse',
     'GroupListResponse',
-    'PersmissionItem',
+    'PermissionItem',
     'PermissionUpdateRequest',
     'GroupPermissionsUpdate',
     'UserPermissionsUpdate',
